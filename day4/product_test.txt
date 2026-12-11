@@ -1,0 +1,8 @@
+Name: klabs
+Cost: 1000
+Details: High performance laptop
+
+Name: klabs
+Cost: 1000
+Details: High performance laptop
+
